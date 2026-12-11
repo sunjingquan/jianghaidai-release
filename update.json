@@ -1,57 +1,55 @@
 {
-  "latestVersion": "0.10.0",
-  "latestBuild": 37,
-  "title": "酱海带 0.10.0 已发布",
+  "latestVersion": "0.10.1",
+  "latestBuild": 38,
+  "title": "酱海带 0.10.1 已发布",
   "notes": [
-    "校园社区全面升级：新增「找搭子」群聊组队闭环、跳蚤快捷改价、帖子目录定位与评论 `@` 提及；私信升级为 IM 级 1v1 会话与消息搜索，支持 9 图相册与精选场景筛选、云端多草稿与富文本发帖台、消息实时同步、双端自托管后台互动通知以及应用内社区账号自助注销。",
-    "全新上线「选课情报」匿名众包共建：采用零学号盲证与端侧加密同步，查分后可匿名查看全校课程给分分布、挂科率与同课教师及合授团队对比，并打通选课助手、课表卡片、成绩页与社区课程讨论的双向跳转。",
-    "多镜像高速更新与安装包大幅瘦身：接入吉隆坡边缘加速节点与四源自动容灾，应用内更新支持 3 并发 2 MiB 分片断点后台下载及设置／关于页进度回显；启用原生库压缩后，安卓安装包体积较上版缩减约一半。",
-    "考试安排、成长战报与个人中枢重构：考试页升级为备考主舞台、同日聚合时刻卡、准考证详情与批量日历导出，并修正跨年 1 月考试学期归属；新增查分高光战报卡与校园足迹报告；「我的」页重构为中枢 Bento 布局、行内分步同步抽屉及关于页免登录功能预览。",
-    "学习中心与课表计划体验打磨：新增统一同步托盘、一键待办、课程置顶智能排序与跨课学习队列控制，根治安卓考试验证码未就绪并完善网页兜底，增强中断提交恢复、未公布成绩兼容与互评资格筛选；修复课表全角周次、12 节海报与离线考试保留。",
-    "隐私合规与透明控制升级：拆绑使用统计与选课共建协议，默认关闭统计并支持随时预览实时上报样本、一键暂停或彻底删除；补齐苹果多目标隐私清单与开源许可页，并加固安卓明文流量策略。",
-    "登录与多账号稳定性增强：加固 WebVPN 防锁保护、正方直连模式历史教师查询与线路状态同步，完善切号缓存隔离与离线数据清理边界。"
+    "校园社区体验升级：新增帖子投票、独立「每周精选」页面、头像缩放过渡名片、成长勋章与校园足迹分享；优化阅读器信息密度与图库下拉关闭手势，修复表情短代码渲染、发帖 Markdown 预览、限流提示重复及连点冷却与批量阅读计时问题。",
+    "全局交互与动效精修：统一全局顶部轻提示与品牌下拉刷新，优化深色模式卡片光泽；首页与课表新增课程卡片缩放过渡、方向舞台动效与键盘导航；学习中心焕新视觉动效，个人计划优化滑动手势与改期撤销；打磨选课情报柱状图与足迹报告节奏。",
+    "选课情报同步加固：统一零学号盲证迁移、支持多设备自动续接、核心评分哈希防重配额优化，并新增单课「我的标签」回显。",
+    "教务规则与校历同步：更新 PU 素质拓展学分口径至 2025 修订版（江海大〔2025〕82 号），同步官方 GPA 绩点换算与体测参考标准，并补充 2027 年国务院放假调休校历。",
+    "学习中心精简为只读同步、课程资料预览与手动作业／签到／互评，待考考试与章节视频改为唤起学习通完成。"
   ],
   "downloadUrl": "https://jianghaidai.com/download",
   "qqGroup": "1049643673",
   "force": false,
   "assets": {
     "androidArm64": {
-      "url": "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-arm64-v8a.apk",
-      "size": 21307200,
-      "sha256": "8627723db24036dac8b7237cab169cc7e4339a204445118b4c06c2b8d2bd94ac",
+      "url": "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-arm64-v8a.apk",
+      "size": 20735261,
+      "sha256": "ae6c804ef43dc4604fc8ff7b4f93375e2ad043b3fc7393657d1d09a7e00213b1",
       "urls": [
-        "https://dl-direct.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-arm64-v8a.apk",
-        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-arm64-v8a.apk",
-        "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-arm64-v8a.apk",
-        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.0/jianghaidai-campus-v0.10.0-android-arm64-v8a.apk"
+        "https://dl-direct.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-arm64-v8a.apk",
+        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-arm64-v8a.apk",
+        "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-arm64-v8a.apk",
+        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.1/jianghaidai-campus-v0.10.1-android-arm64-v8a.apk"
       ]
     },
     "androidArmv7": {
-      "url": "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-armeabi-v7a.apk",
-      "size": 21575402,
-      "sha256": "3845c6d49d4bc9a71353082dae28b42ae2766c070886b6611a1e76815be36a32",
+      "url": "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-armeabi-v7a.apk",
+      "size": 20992723,
+      "sha256": "e92450fc2845bd1984b6385c4ebe35a356189aadf0f0f46ea4199bf6338f1b13",
       "urls": [
-        "https://dl-direct.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-armeabi-v7a.apk",
-        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-armeabi-v7a.apk",
-        "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-armeabi-v7a.apk",
-        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.0/jianghaidai-campus-v0.10.0-android-armeabi-v7a.apk"
+        "https://dl-direct.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-armeabi-v7a.apk",
+        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-armeabi-v7a.apk",
+        "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-armeabi-v7a.apk",
+        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.1/jianghaidai-campus-v0.10.1-android-armeabi-v7a.apk"
       ]
     },
     "androidX64": {
-      "url": "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-x86_64.apk",
-      "size": 21534285,
-      "sha256": "b9496ee9e89ee217323d81b3f231b853b7f6b1cb94b1dc33546e31a1436fff81",
+      "url": "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-x86_64.apk",
+      "size": 20951906,
+      "sha256": "08682b01bcdbf029e46def8ad276f624f83c396014428dd6f04a068aa040d168",
       "urls": [
-        "https://dl-direct.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-x86_64.apk",
-        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-x86_64.apk",
-        "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android-x86_64.apk",
-        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.0/jianghaidai-campus-v0.10.0-android-x86_64.apk"
+        "https://dl-direct.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-x86_64.apk",
+        "https://dl-direct.jianghaidai.com:58443/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-x86_64.apk",
+        "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android-x86_64.apk",
+        "https://github.com/sunjingquan/jianghaidai-release/releases/download/v0.10.1/jianghaidai-campus-v0.10.1-android-x86_64.apk"
       ]
     },
     "androidAppBundle": {
-      "url": "https://dl.jianghaidai.com/releases/v0.10.0/jianghaidai-campus-v0.10.0-android.aab",
-      "size": 117152271,
-      "sha256": "d5311828919ed18139706afe77dbbb81caea630e040d03abbd6defe4154f9770"
+      "url": "https://dl.jianghaidai.com/releases/v0.10.1/jianghaidai-campus-v0.10.1-android.aab",
+      "size": 115298243,
+      "sha256": "fcd20708f8845302637eed625373c6531ed71ecb32a47f09d81c483c072a9455"
     }
   }
 }
